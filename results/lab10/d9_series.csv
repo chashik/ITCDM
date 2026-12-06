@@ -1,0 +1,101 @@
+country,indicator,source,identifier,unit,months,first month,last month,raw files (data/raw/d9),downloaded
+BY,price_flour_wheat,Belstat,"Belstat, average retail prices of goods, monthly tables",BYN/kg,61,2020-12,2025-12,belstat/goods/*,2026-10-17 ... 2026-10-21
+BY,price_milk,Belstat,"Belstat, average retail prices of goods, monthly tables",BYN/l,61,2020-12,2025-12,belstat/goods/*,2026-10-17 ... 2026-10-21
+BY,price_petrol,Belstat,"Belstat, average retail prices of goods, monthly tables",BYN/l,61,2020-12,2025-12,belstat/goods/*,2026-10-17 ... 2026-10-21
+BY,price_sugar,Belstat,"Belstat, average retail prices of goods, monthly tables",BYN/kg,61,2020-12,2025-12,belstat/goods/*,2026-10-17 ... 2026-10-21
+BY,price_flour_wheat,FAO FPMA,"FAO GIEWS FPMA, series 9b5697fb-4ad4-4a15-a6e8-23ad23157ab3",BYN/kg,61,2020-12,2025-12,fao/series_9b5697fb*,2026-10-17
+BY,cpi_yoy,Belstat,"Belstat, consumer price index, 2010 = 100 (IPC-0926.xlsx)",%,61,2020-12,2025-12,belstat/IPC-0926.xlsx,2026-10-17
+BY,cpi_mom,Belstat,"Belstat, consumer price index, 2010 = 100 (IPC-0926.xlsx)",%,61,2020-12,2025-12,belstat/IPC-0926.xlsx,2026-10-17
+BY,cpi_yoy,IMF CPI,"IMF STA CPI, BLR.CPI._T.YOY_PCH_PA_PT.M",%,60,2021-01,2025-12,imf/cpi.json,2026-10-17
+PL,cpi_yoy,IMF CPI,"IMF STA CPI, POL.CPI._T.YOY_PCH_PA_PT.M",%,60,2021-01,2025-12,imf/cpi.json,2026-10-17
+BY,policy_rate_avg,NBRB API,"NBRB API, refinancingrate",% p.a.,61,2020-12,2025-12,nbrb_api/refinancingrate.json,2026-10-17
+BY,policy_rate,NBRB API,"NBRB API, refinancingrate",% p.a.,61,2020-12,2025-12,nbrb_api/refinancingrate.json,2026-10-17
+BY,policy_rate,IMF MFS,"IMF STA MFS_IR, BLR, MFS166",% p.a.,60,2021-01,2025-12,imf/mfs_ir.xml,2026-10-17
+BY,lending_rate_all,IMF MFS,"IMF STA MFS_IR, BLR, MFS162",% p.a.,60,2021-01,2025-12,imf/mfs_ir.xml,2026-10-17
+BY,deposit_rate_all,IMF MFS,"IMF STA MFS_IR, BLR, MFS135",% p.a.,60,2021-01,2025-12,imf/mfs_ir.xml,2026-10-17
+BY,mortgage_rate,NBRB xlsx,"NBRB, average interest rates on new loans and deposits, avgintratesdyn/YYYY_ru.xlsx, sheet НВ",% p.a.,60,2021-01,2025-12,manual/nbrb/www.nbrb.by/statistics/financialmarkets/avgintratesdyn/*,2026-10-17
+BY,mortgage_rate_nonpref,NBRB xlsx,"NBRB, average interest rates on new loans and deposits, avgintratesdyn/YYYY_ru.xlsx, sheet НВ",% p.a.,60,2021-01,2025-12,manual/nbrb/www.nbrb.by/statistics/financialmarkets/avgintratesdyn/*,2026-10-17
+BY,deposit_rate_new_indiv,NBRB xlsx,"NBRB, average interest rates on new loans and deposits, avgintratesdyn/YYYY_ru.xlsx, sheet НВ",% p.a.,60,2021-01,2025-12,manual/nbrb/www.nbrb.by/statistics/financialmarkets/avgintratesdyn/*,2026-10-17
+BY,mortgage_rate,NBRB bulletin,"NBRB statistical bulletin, table 3.7",% p.a.,60,2021-01,2025-12,manual/nbrb/www.nbrb.by/publications/bulletin/*,2026-10-17
+BY,mortgage_rate_nonpref,NBRB bulletin,"NBRB statistical bulletin, table 3.7",% p.a.,60,2021-01,2025-12,manual/nbrb/www.nbrb.by/publications/bulletin/*,2026-10-17
+BY,gov_bond_long_yield_byn_placement,NBRB bulletin,"NBRB statistical bulletin, table 3.38/3.39",% p.a.,36,2021-04,2025-12,manual/nbrb/www.nbrb.by/publications/bulletin/*,2026-10-17
+BY,gov_bond_long_yield_eur_placement,NBRB bulletin,"NBRB statistical bulletin, table 3.38/3.39",% p.a.,3,2023-02,2025-12,manual/nbrb/www.nbrb.by/publications/bulletin/*,2026-10-17
+BY,gov_bond_long_yield_usd_placement,NBRB bulletin,"NBRB statistical bulletin, table 3.38/3.39",% p.a.,44,2021-01,2025-12,manual/nbrb/www.nbrb.by/publications/bulletin/*,2026-10-17
+BY,gov_bond_short_yield_byn_placement,NBRB bulletin,"NBRB statistical bulletin, table 3.38/3.39",% p.a.,13,2022-07,2025-11,manual/nbrb/www.nbrb.by/publications/bulletin/*,2026-10-17
+BY,gov_bond_short_yield_eur_placement,NBRB bulletin,"NBRB statistical bulletin, table 3.38/3.39",% p.a.,14,2022-10,2025-12,manual/nbrb/www.nbrb.by/publications/bulletin/*,2026-10-17
+BY,gov_bond_short_yield_usd_placement,NBRB bulletin,"NBRB statistical bulletin, table 3.38/3.39",% p.a.,7,2022-09,2025-10,manual/nbrb/www.nbrb.by/publications/bulletin/*,2026-10-17
+BY,bond_bank_usd_coupon,Minfin register,"Ministry of Finance of Belarus, register of bonds in circulation (obl_obr_MMYY.xlsx)",% p.a.,60,2021-01,2025-12,minfin_by/register/*,2026-10-17
+BY,bond_bank_byn_coupon,Minfin register,"Ministry of Finance of Belarus, register of bonds in circulation (obl_obr_MMYY.xlsx)",% p.a.,60,2021-01,2025-12,minfin_by/register/*,2026-10-17
+PL,cpi_yoy,Eurostat HICP,"Eurostat prc_hicp_manr, geo=PL, coicop=CP00",%,61,2020-12,2025-12,eurostat/prc_hicp_manr_PL.json,2026-10-17
+PL,cpi_mom,Eurostat HICP,"Eurostat prc_hicp_mmor, geo=PL, coicop=CP00",%,61,2020-12,2025-12,eurostat/prc_hicp_mmor_PL.json,2026-10-17
+PL,cpi_yoy,OECD CPI,"OECD DSD_PRICES@DF_PRICES_ALL, POL.M.N.CPI.PA._T.N.GY",%,61,2020-12,2025-12,oecd/cpi_pol.csv,2026-10-17
+PL,policy_rate,NBP,"NBP, reference rate (stopy_procentowe_archiwum.xml)",% p.a.,61,2020-12,2025-12,nbp/stopy_archiwum.xml,2026-10-17
+PL,policy_rate_avg,NBP,"NBP, reference rate (stopy_procentowe_archiwum.xml)",% p.a.,61,2020-12,2025-12,nbp/stopy_archiwum.xml,2026-10-17
+PL,policy_rate,BIS,"BIS WS_CBPOL, M.PL",% p.a.,61,2020-12,2025-12,bis/cbpol.csv,2026-10-17
+PL,policy_rate,IMF MFS,"IMF STA MFS_IR, POL, MFS166",% p.a.,60,2021-01,2025-12,imf/mfs_ir.xml,2026-10-17
+PL,mortgage_rate,NBP MIR,"NBP MIR, stopy_proc_pl_srdW.xlsx, sheet 4 OPN2PLN, housing loans",% p.a.,61,2020-12,2025-12,nbp/mir/*,2026-10-17
+PL,mortgage_rate,ECB MIR,"ECB MIR, M.PL.B.A2C.A.R.A.2250.PLN.N",% p.a.,61,2020-12,2025-12,ecb/mir_pl.csv,2026-10-17
+PL,gov_bond_10y,Eurostat,"Eurostat irt_lt_mcby_m, geo=PL",% p.a.,61,2020-12,2025-12,eurostat/irt_lt_mcby_m_PL.json,2026-10-17
+PL,gov_bond_10y,IMF MFS,"IMF STA MFS_IR, POL, S13BOND",% p.a.,60,2021-01,2025-12,imf/mfs_ir.xml,2026-10-17
+PL,price_flour_wheat,GUS annual x HICP,"GUS BDL variable 4953, 1749185; Eurostat prc_hicp_midx, geo=PL, coicop=CP01112",PLN/kg,61,2020-12,2025-12,gus/annual_*,2026-10-17
+PL,price_flour_wheat_annual,GUS annual,"GUS BDL variable 4953, 1749185",PLN/kg,5,2021-06,2025-06,gus/annual_*,2026-10-17
+PL,price_milk,GUS annual x HICP,"GUS BDL variable 4975; Eurostat prc_hicp_midx, geo=PL, coicop=CP01141",PLN/l,61,2020-12,2025-12,gus/annual_*,2026-10-17
+PL,price_milk_annual,GUS annual,GUS BDL variable 4975,PLN/l,5,2021-06,2025-06,gus/annual_*,2026-10-17
+PL,price_sugar,GUS annual x HICP,"GUS BDL variable 4994; Eurostat prc_hicp_midx, geo=PL, coicop=CP01181",PLN/kg,61,2020-12,2025-12,gus/annual_*,2026-10-17
+PL,price_sugar_annual,GUS annual,GUS BDL variable 4994,PLN/kg,5,2021-06,2025-06,gus/annual_*,2026-10-17
+PL,price_petrol,GUS annual x HICP,"GUS BDL variable 196398; Eurostat prc_hicp_midx, geo=PL, coicop=CP07222",PLN/l,61,2020-12,2025-12,gus/annual_*,2026-10-17
+PL,price_petrol_annual,GUS annual,GUS BDL variable 196398,PLN/l,5,2021-06,2025-06,gus/annual_*,2026-10-17
+PL,price_petrol,EC Oil Bulletin,"European Commission, Weekly Oil Bulletin, prices with taxes, Euro-super 95",PLN/l,61,2020-12,2025-12,ec_oil/history.xlsx,2026-10-17
+PL,bond_COI_first_rate,obligacjeskarbowe.pl,"obligacjeskarbowe.pl, savings bonds COI, issue pages",% p.a.,60,2021-01,2025-12,obligacje/issues/COI*,2026-10-17
+PL,bond_COI_realized,computed,"obligacjeskarbowe.pl, savings bonds COI, computed from the issue pages",% p.a.,60,2021-01,2025-12,obligacje/issues/COI*,2026-10-17
+PL,bond_DOR_first_rate,obligacjeskarbowe.pl,"obligacjeskarbowe.pl, savings bonds DOR, issue pages",% p.a.,43,2022-06,2025-12,obligacje/issues/DOR*,2026-10-17
+PL,bond_DOR_realized,computed,"obligacjeskarbowe.pl, savings bonds DOR, computed from the issue pages",% p.a.,43,2022-06,2025-12,obligacje/issues/DOR*,2026-10-17
+PL,bond_EDO_first_rate,obligacjeskarbowe.pl,"obligacjeskarbowe.pl, savings bonds EDO, issue pages",% p.a.,60,2021-01,2025-12,obligacje/issues/EDO*,2026-10-17
+PL,bond_EDO_realized,computed,"obligacjeskarbowe.pl, savings bonds EDO, computed from the issue pages",% p.a.,60,2021-01,2025-12,obligacje/issues/EDO*,2026-10-17
+PL,bond_ROR_first_rate,obligacjeskarbowe.pl,"obligacjeskarbowe.pl, savings bonds ROR, issue pages",% p.a.,43,2022-06,2025-12,obligacje/issues/ROR*,2026-10-17
+PL,bond_ROR_realized,computed,"obligacjeskarbowe.pl, savings bonds ROR, computed from the issue pages",% p.a.,43,2022-06,2025-12,obligacje/issues/ROR*,2026-10-17
+PL,bond_TOS_first_rate,obligacjeskarbowe.pl,"obligacjeskarbowe.pl, savings bonds TOS, issue pages",% p.a.,41,2022-08,2025-12,obligacje/issues/TOS*,2026-10-17
+PL,bond_TOS_realized,computed,"obligacjeskarbowe.pl, savings bonds TOS, computed from the issue pages",% p.a.,41,2022-08,2025-12,obligacje/issues/TOS*,2026-10-17
+PL,bond_TOZ_first_rate,obligacjeskarbowe.pl,"obligacjeskarbowe.pl, savings bonds TOZ, issue pages",% p.a.,17,2021-02,2022-07,obligacje/issues/TOZ*,2026-10-17
+PL,bond_TOZ_realized,computed,"obligacjeskarbowe.pl, savings bonds TOZ, computed from the issue pages",% p.a.,0,,,obligacje/issues/TOZ*,2026-10-17
+RU,price_flour_wheat,FAO FPMA,"FAO GIEWS FPMA, series 51e217ea-0635-4028-8e27-5c11c36508c2",RUB/kg,61,2020-12,2025-12,fao/series_RUS_flour.json,2026-10-19
+RU,price_milk,FAO FPMA,"FAO GIEWS FPMA, series 2daade04-cf07-4d68-8333-7ea6804774bb",RUB/l,59,2020-12,2025-12,fao/series_RUS_milk.json,2026-10-19
+RU,cpi_item_flour,EEC (Rosstat),"EEC, info blocks on consumer prices, InfoCPIyyyy12.pdf",index,5,2020-12,2024-12,eec/InfoCPI*,2026-10-19
+BY,cpi_item_flour_eec,EEC (Belstat),"EEC, info blocks on consumer prices, InfoCPIyyyy12.pdf",% Dec/Dec,4,2021-12,2024-12,eec/InfoCPI*,2026-10-19
+RU,cpi_item_milk_dairy,EEC (Rosstat),"EEC, info blocks on consumer prices, InfoCPIyyyy12.pdf",index,6,2020-12,2025-12,eec/InfoCPI*,2026-10-19
+BY,cpi_item_milk_dairy_eec,EEC (Belstat),"EEC, info blocks on consumer prices, InfoCPIyyyy12.pdf",% Dec/Dec,5,2021-12,2025-12,eec/InfoCPI*,2026-10-19
+RU,cpi_item_sugar,EEC (Rosstat),"EEC, info blocks on consumer prices, InfoCPIyyyy12.pdf",index,6,2020-12,2025-12,eec/InfoCPI*,2026-10-19
+RU,price_sugar,EEC (Rosstat),"EEC, info blocks on consumer prices, InfoCPIyyyy12.pdf",index Dec 2020 = 100,6,2020-12,2025-12,eec/InfoCPI*,2026-10-19
+BY,cpi_item_sugar_eec,EEC (Belstat),"EEC, info blocks on consumer prices, InfoCPIyyyy12.pdf",% Dec/Dec,5,2021-12,2025-12,eec/InfoCPI*,2026-10-19
+RU,cpi_item_petrol,EEC (Rosstat),"EEC, info blocks on consumer prices, InfoCPIyyyy12.pdf",index,6,2020-12,2025-12,eec/InfoCPI*,2026-10-19
+RU,price_petrol,EEC (Rosstat),"EEC, info blocks on consumer prices, InfoCPIyyyy12.pdf",index Dec 2020 = 100,6,2020-12,2025-12,eec/InfoCPI*,2026-10-19
+BY,cpi_item_petrol_eec,EEC (Belstat),"EEC, info blocks on consumer prices, InfoCPIyyyy12.pdf",% Dec/Dec,5,2021-12,2025-12,eec/InfoCPI*,2026-10-19
+RU,cpi_mom,EEC (Rosstat),"EEC, Series_CPI/CPI_1.xls",%,61,2020-12,2025-12,eec/CPI_1.xls,2026-10-19
+RU,cpi_yoy,EEC (Rosstat),"EEC, Series_CPI/CPI_3.xls",%,61,2020-12,2025-12,eec/CPI_3.xls,2026-10-19
+RU,cpi_yoy,Bank of Russia,"Bank of Russia, table Inflation and key rate (hd_base/infl)",%,61,2020-12,2025-12,cbr/infl.html,2026-10-19
+RU,policy_rate_avg,Bank of Russia,"Bank of Russia, key rate (hd_base/KeyRate)",% p.a.,61,2020-12,2025-12,cbr/keyrate.html,2026-10-19
+RU,policy_rate,Bank of Russia,"Bank of Russia, key rate (hd_base/KeyRate)",% p.a.,61,2020-12,2025-12,cbr/keyrate.html,2026-10-19
+RU,policy_rate,Bank of Russia (monthly table),"Bank of Russia, table Inflation and key rate (hd_base/infl)",% p.a.,61,2020-12,2025-12,cbr/infl.html,2026-10-19
+RU,mortgage_rate,Bank of Russia,"Bank of Russia, 02_13_Rates_mortgage.xlsx",% p.a.,61,2020-12,2025-12,cbr/02_13_Rates_mortgage.xlsx,2026-10-19
+RU,housing_loan_rate,Bank of Russia,"Bank of Russia, 02_08_Rates_housing.xlsx",% p.a.,61,2020-12,2025-12,cbr/02_08_Rates_housing.xlsx,2026-10-19
+RU,gov_bond_10y,Bank of Russia,"Bank of Russia, zero-coupon yield curve of federal loan bonds (hd_base/zcyc_params)",% p.a.,61,2020-12,2025-12,cbr/zcyc.html,2026-10-19
+RU,gov_bond_5y,Bank of Russia,"Bank of Russia, zero-coupon yield curve of federal loan bonds (hd_base/zcyc_params)",% p.a.,61,2020-12,2025-12,cbr/zcyc.html,2026-10-19
+RU,gov_bond_tr_index,Moscow Exchange,"Moscow Exchange, index RGBITR",index,61,2020-12,2025-12,moex/rgbitr_*,2026-10-22
+LT,price_flour_wheat,Eurostat HICP,"Eurostat prc_hicp_midx, geo=LT, coicop=CP01112, unit=I15",index 2015 = 100,61,2020-12,2025-12,eurostat/midx_CP01112_LT.json,2026-10-19
+LT,price_milk,Eurostat HICP,"Eurostat prc_hicp_midx, geo=LT, coicop=CP01141, unit=I15",index 2015 = 100,61,2020-12,2025-12,eurostat/midx_CP01141_LT.json,2026-10-19
+LT,price_sugar,Eurostat HICP,"Eurostat prc_hicp_midx, geo=LT, coicop=CP01181, unit=I15",index 2015 = 100,61,2020-12,2025-12,eurostat/midx_CP01181_LT.json,2026-10-19
+LT,price_petrol_index,Eurostat HICP,"Eurostat prc_hicp_midx, geo=LT, coicop=CP07222, unit=I15",index 2015 = 100,61,2020-12,2025-12,eurostat/midx_CP07222_LT.json,2026-10-19
+LT,price_petrol,EC Oil Bulletin,"European Commission, Weekly Oil Bulletin, prices with taxes, Euro-super 95",EUR/l,61,2020-12,2025-12,ec_oil/history.xlsx,2026-10-17
+LT,cpi_yoy,Eurostat HICP,"Eurostat prc_hicp_manr, geo=LT, coicop=CP00",%,61,2020-12,2025-12,eurostat/prc_hicp_manr_LT.json,2026-10-19
+LT,cpi_mom,Eurostat HICP,"Eurostat prc_hicp_mmor, geo=LT, coicop=CP00",%,61,2020-12,2025-12,eurostat/prc_hicp_mmor_LT.json,2026-10-19
+LT,cpi_national_yoy,OECD CPI,"OECD DSD_PRICES@DF_PRICES_ALL, LTU.M.N.CPI.PA._T.N.GY",%,61,2020-12,2025-12,oecd/cpi_ltu.csv,2026-10-19
+LT,policy_rate,ECB,"ECB FM, D.U2.EUR.4F.KR.DFR.LEV",% p.a.,61,2020-12,2025-12,ecb/dfr.csv,2026-10-19
+LT,policy_rate_avg,ECB,"ECB FM, D.U2.EUR.4F.KR.DFR.LEV",% p.a.,61,2020-12,2025-12,ecb/dfr.csv,2026-10-19
+LT,policy_rate_mro,ECB,"ECB FM, D.U2.EUR.4F.KR.MRR_FR.LEV",% p.a.,61,2020-12,2025-12,ecb/mro.csv,2026-10-19
+LT,mortgage_rate,ECB MIR,"ECB MIR, M.LT.B.A2C.A.R.A.2250.EUR.N",% p.a.,61,2020-12,2025-12,ecb/mir_lt.csv,2026-10-19
+LT,gov_bond_10y,Eurostat,"Eurostat irt_lt_mcby_m, geo=LT",% p.a.,61,2020-12,2025-12,eurostat/irt_lt_mcby_m_LT.json,2026-10-19
+LT,gov_bond_10y_ea,Eurostat,"Eurostat irt_lt_mcby_m, geo=EA",% p.a.,61,2020-12,2025-12,eurostat/irt_lt_mcby_m_EA.json,2026-10-22
+BY,fx_usd,IMF ER,"IMF STA ER, BLR, national currency per US dollar, period average",BYN/USD,61,2020-12,2025-12,imf/er_BLR.xml,2026-10-19
+PL,fx_usd,IMF ER,"IMF STA ER, POL, national currency per US dollar, period average",PLN/USD,61,2020-12,2025-12,imf/er_POL.xml,2026-10-19
+RU,fx_usd,IMF ER,"IMF STA ER, RUS, national currency per US dollar, period average",RUB/USD,61,2020-12,2025-12,imf/er_RUS.xml,2026-10-19
+LT,fx_usd,ECB,"ECB EXR, M.USD.EUR.SP00.A",USD/EUR,61,2020-12,2025-12,ecb/exr_usd.csv,2026-10-19

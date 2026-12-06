@@ -1,0 +1,6 @@
+100 series written to results/lab10/d9_series.csv; without identifier: 0
+country
+BY    31
+LT    15
+PL    34
+RU    20

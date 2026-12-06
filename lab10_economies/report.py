@@ -6,10 +6,11 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
+from statsmodels.stats.multitest import multipletests
 
 from dmfin.reporting import fmt, save_numbers, save_table
 
-from .common import COUNTRIES
+from .common import COUNTRIES, PERIOD, panel
 from .paths import DATA, RESULTS
 
 C4 = list(COUNTRIES)                                   # BY, PL, RU, LT
@@ -123,6 +124,11 @@ def growth(num):
     for c in C4:
         for k, lab in keys:
             num[f"mean_{lab.replace(' ', '_')}_{c}"] = float(rt[c].loc[k, "2021-2025"])
+    by = panel("BY", base=True).loc[:PERIOD[1]].iloc[1:]      # a mean of table 5.6 is over the months with a value:
+    placed = by["bond_gov"].notna()                            # Belarusian bonds are placed in some months only
+    num["bond_months_BY"] = int(placed.sum())
+    num["bond_months_2022_BY"] = int(placed[by.index.year == 2022].sum())
+    num["bond_inflation_BY"] = f1(by.loc[placed, "cpi_yoy"].mean())        # one decimal, as in the table
     sv = {c: read(f"q1_savings_{c}", index_col=0) for c in C4}
     bond = lambda c: "government bond in USD, in BYN" if c == "BY" else "government bond, 10 years, holder"
     t = pd.DataFrame({COUNTRIES[c]: {"cash": float(sv[c].loc["cash (no interest)", "real value of 100"]),
@@ -249,10 +255,14 @@ def forecasting(num):
                 for m in order:                        # as in the tables: * when different from "no change"
                     num[f"rel_{tag}_{h}_{c}_{m.replace(' ', '')}"] = star(g[g.model == m].iloc[0])
         num[f"forecasts_{tag}"] = int(q["forecasts"].max())
+        p = q["DM p vs random walk"].dropna()                 # the comparisons of a panel as one family of tests
+        num[f"dm_tests_{tag}"], num[f"dm_nominal_{tag}"] = len(p), int((p < 0.05).sum())
+        num[f"dm_bh_{tag}"] = int(multipletests(p, 0.05, "fdr_bh")[0].sum())
     mi = read("q4_mutual_information")
     for c in C4:
         g = mi[mi.country == c]
         num[f"mi_sig_{c}"], num[f"mi_feat_{c}"] = int((g["cyclic-shift p"] < 0.05).sum()), len(g)
+        num[f"mi_bh_{c}"] = int(multipletests(g["cyclic-shift p"], 0.05, "fdr_bh")[0].sum())
 
 
 def fuzzy(num):

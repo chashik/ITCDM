@@ -10,6 +10,7 @@ results/lab10/<stage>_report.txt.
   fuzzy_tools  fuzzy match, linguistic summaries, Takagi-Sugeno reaction rules, fuzzy regimes     (stage q6)
   further      the further methods of chapter 4: k-medoids, spectral clustering, hidden Markov model, FP-growth,
                conditional inference trees, sequential covering, Bayesian network                 (stage q7)
+  series_list  the list of the series of D9 with identifiers and download dates (results/lab10/d9_series.csv)
   illustrations  figures that accompany the tables of stages 1-5 (paper/figures/lab10_*)
   report       tables and numbers for Part 3 of the guide (paper/generated/lab10_*)
 Run (from code/):  python -m lab10_economies.run
@@ -21,7 +22,7 @@ import warnings
 
 from .paths import RESULTS
 
-STAGES = ["prepare", "growth", "relations", "patterns", "forecasting", "compare", "fuzzy_tools", "further", "illustrations", "report"]
+STAGES = ["prepare", "growth", "relations", "patterns", "forecasting", "compare", "fuzzy_tools", "further", "series_list", "illustrations", "report"]
 
 
 def main():
